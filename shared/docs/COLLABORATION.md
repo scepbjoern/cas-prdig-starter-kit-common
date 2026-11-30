@@ -59,3 +59,7 @@ Inhaltlich eigenständig besprochene Anforderungen, Akzeptanzkriterien, Testszen
 ## Zuständigkeit und Moodle-Weiterweg
 
 Die Rollen- und Übergaberegel samt Kapitelzuordnung in [PIV-WORKFLOW.md](PIV-WORKFLOW.md) gilt auch für selbstgewählte Folgeaufträge. E2E koordiniert die Solution; Systemplanung und -bau bleiben in den zuständigen Systemchats. Am fachlichen Abschluss zu menschlicher Prüfung, passendem Moodle-Kapitel und Zielchat führen; nicht nach jedem Hilfsschritt wiederholen.
+
+## Lokale Ressourcen
+
+Bei Codebau, Tests und Einrichtung gelten [lokale Ressourcen und Bereinigung](LOCAL-RESOURCES.md): eigene Nebenressourcen und Systemänderungen im gemeinsamen gerätelokalen Register erfassen, entbehrliche eigene Testreste zeitnah entfernen. Keine separate Liste je Chat, keine Bestandsdaten nach GitHub. Die abschliessende Projektbereinigung übernimmt cleanup-project nach Sicherungsprüfung und konkreter Bestätigung.

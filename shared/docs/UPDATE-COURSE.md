@@ -1,6 +1,6 @@
 # Kursdateien bestehender Gruppen-Repositories aktualisieren
 
-**Zielversion: 0.1.0-preview.7 · 30.11.2026.**
+**Zielversion: 0.1.0-preview.8 · 30.11.2026.**
 
 preview.7 präzisiert Zuständigkeitsgrenzen, Moodle-Weiterwege sowie Wiederanlauf- und Designprüfung. Das getestete Webprofil aus preview.6 bleibt unverändert; dieses Update erfordert keine Migration der Anwendung.
 
@@ -14,7 +14,7 @@ Bestimmt für euer E2E-Repository und jedes bereits vorhandene System-Repository
 
 Öffnet den bisherigen Projektchat für das betreffende Repository. Falls dort mehrere Repositories bearbeitet werden, nennt zusätzlich das gewünschte Repository. Gebt folgenden Auftrag:
 
-> Aktualisiere die Kursdateien dieses bestehenden Gruppen-Repositories auf die Kursversion **0.1.0-preview.7**.
+> Aktualisiere die Kursdateien dieses bestehenden Gruppen-Repositories auf die Kursversion **0.1.0-preview.8**.
 >
 > Lies README.md und AGENTS.md. Prüfe Git-Status, vorhandene lokale Änderungen und den Stand unseres eigenen GitHub-Repositories. Erhalte auch unversionierte Dateien und bereits vorbereitete Commits; sichere das Update nachvollziehbar getrennt von unserer eigenen Arbeit.
 >
@@ -47,3 +47,5 @@ Der beschriebene dateiweise Updateweg wurde am 26.11.2026 an einer bestehenden E
 ## 5 Webprofil und bestehende Anwendungen
 
 preview.6 enthält ein neu geprüftes Webprofil unter profiles/web-next. Bei noch nicht aufgebauten Systemen genügt das Kursupdate; bootstrap-system verwendet später dieses Profil. Eine bereits aufgebaute Anwendung hat eigene Paketdateien an der Repository-Wurzel. Diese niemals pauschal durch das Profil ersetzen. Ein Kursupdate allein migriert ihre Abhängigkeiten und ihre fachliche Architektur nicht. Der zuständige Projektagent gleicht auf ausdrücklichen Auftrag die gespeicherte Architektur, lokale Node-/npm-Version, zusätzliche Bibliotheken und Paketdateien ab, erneuert das Lockfile passend und prüft Typen, Build, Start, Schnittstellen und Oberfläche. PROFILE.md enthält die getestete Kombination und ihre Grenzen.
+
+Bei preview.8 das neue lokale Ressourcenwerkzeug und cleanup-project sowie im System-Kit profiles/camunda-8-run gezielt mit übernehmen. Vorhandene .prdig-Register sind gerätelokale Bestandsdaten und dürfen weder ersetzt noch committet werden. Ein Kursupdate ist kein Auftrag zur Bereinigung oder Änderung bestehender Anwendungen/Laufzeiten.

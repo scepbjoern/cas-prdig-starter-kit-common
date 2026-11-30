@@ -8,7 +8,7 @@ Die bezeichnete Common-Version wird in die Kits kopiert. Während einer Durchfü
 - [PIV-Workflow](shared/docs/PIV-WORKFLOW.md)
 - [Modellwahl und Denkstufen](shared/docs/MODEL-POLICY.md)
 - [Glossar](shared/docs/GLOSSARY.md)
-- [Fünf Darstellungen](shared/docs/DIAGRAMS.md)
+- [Sechs Darstellungen](shared/docs/DIAGRAMS.md)
 - [GitHub und Zusammenarbeit](shared/docs/COLLABORATION.md)
 - [Design-Brief-Demo](examples/design-brief-demo/README.md)
 - [Prüfstand](VALIDATION.md)
@@ -18,3 +18,5 @@ Maintainer: Änderungen an gemeinsamen Inhalten ausschliesslich hier vornehmen. 
 Die bisherige Frühjahrsversion bleibt im Repository cas-prdig-starter-kit erhalten. Diese neue Fassung ist eine eigenständige Vorlage, kein automatisches Upgrade laufender Projekte.
 
 Die [Moodle-Anleitung](https://moodle.zhaw.ch/mod/page/view.php?id=2193026) führt durch die Arbeitsschritte. Lest vor dem nächsten Schritt das vom Agenten genannte Kapitel und beachtet den Zielchat. Die Kapitelzuordnung steht im [PIV-Workflow](shared/docs/PIV-WORKFLOW.md).
+
+[Lokale Ressourcen und abschliessende Bereinigung](shared/docs/LOCAL-RESOURCES.md): Die Agents führen ein gemeinsames unversioniertes Register pro Projekt und Gerät. Nach Abschluss mit cleanup-project konkrete lokale Bestände prüfen und nach Bestätigung entfernen; GitHub bleibt erhalten.

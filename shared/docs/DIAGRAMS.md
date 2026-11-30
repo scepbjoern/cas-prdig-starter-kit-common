@@ -1,4 +1,4 @@
-# Fünf Ansichten auf den Workflow
+# Sechs Ansichten auf den Workflow
 
 Die Ansichten beantworten unterschiedliche Fragen. Orange kennzeichnet menschliche Entscheidungen, Blau Agentenarbeit, Grün gespeicherte Ergebnisse. Die Diagramme sind editierbare Mermaid-Quellen. Die SVG-Ansichten 1, 3 und 5 fassen die aktualisierten Wege kompakt zusammen; ihr SVG ist ebenfalls editierbar.
 
@@ -29,10 +29,10 @@ flowchart TB
   D --> W
   P --> W
   W -->|Feature-Weg| F
-  W -->|Mock oder Bauversuch| G[build-system: Gesamtbau und Prüfung]
+  W -->|Gesamtbau oder Bauversuch| G[build-system: Gesamtbau und Prüfung]
   G --> MH[Mensch: Ergebnis prüfen]
-  MH -->|Mock| ES
-  MH -->|Versuch: Erkenntnisse| P
+  MH -->|bewusst übernommen| ES
+  MH -->|Planänderung nötig| P
   H --> ES
   classDef human fill:#fff0d9,stroke:#ba6b15,color:#432b14
   classDef artifact fill:#e5f4ec,stroke:#348365,color:#183d30
@@ -76,8 +76,8 @@ flowchart TB
   P[System-Planungschat: PRD, Design, Architektur, slice-features] --> B[Neuer Implementierungschat: build-system]
   B --> H[Mensch: ausprobieren und Rückmeldung geben]
   H --> U[Planung bei Bedarf konsistent nachführen]
-  U --> M[Mock: Code behalten und gezielt verbessern]
-  U --> E[Versuchsbranch: Erkenntnisse nutzen, regulär neu bauen]
+  U --> M[Geprüften Code bewusst übernehmen und weiterentwickeln]
+  U --> E[Bei Bedarf: gezielte Feature-Pläne für weitere Arbeit]
   B -. bei fehlendem Fundament .-> BS[bootstrap-system]
   M --> T[Verträge prüfen, fachlich abnehmen, integrieren]
   classDef human fill:#fff0d9,stroke:#ba6b15,color:#432b14
@@ -86,7 +86,7 @@ flowchart TB
   class B,M,E,T,BS agent
 ~~~
 
-Mocks werden normalerweise insgesamt gebaut und mit gezielten Änderungsaufträgen verbessert, ohne Pflicht zu einzelnen Feature Plans. Ihr Code ist reguläre Umsetzung. Für andere Systeme bleibt der begrenzte Bauversuch optional; Code aus reinen Explorationsexperimenten wird nicht in die systematische Umsetzung übernommen. Beide Wege respektieren bestätigte Verträge; automatische Tests ersetzen keine menschliche Abnahme.
+Mocks werden normalerweise insgesamt gebaut. Auch andere Systeme dürfen den ausgewählten Umfang zusammenhängend bauen und nach Prüfung bewusst übernehmen. Keine Pflicht zu einzelnen Feature Plans oder Neubau; grössere/unklare Erweiterungen bei Bedarf gezielt planen. Beide Wege respektieren bestätigte Verträge; automatische Tests ersetzen keine menschliche Abnahme.
 
 ## 4. Integration und gemeinsame Ausbaustufe
 
@@ -143,12 +143,12 @@ flowchart TB
   end
   IA --> SI
   W -->|Feature-Weg| FP
-  W -->|Mock oder begrenzter Bauversuch| MB[B: build-system]
+  W -->|Gesamtbau oder begrenzter Versuch| MB[B: build-system]
   MB -. bei Bedarf .-> BS[B: bootstrap-system]
   IM -. bei Bedarf .-> BS
   MB --> MT[B: Verträge und Szenarien prüfen]
-  MT -->|Mock| MH[M: Mock fachlich abnehmen]
-  MT -->|Bauversuch| EX[M: Versuch auswerten und Planung nachführen]
+  MT --> MH[M: Ergebnis fachlich prüfen und bewusst übernehmen]
+  MT -->|Planänderung nötig| EX[M: Versuch auswerten und Planung nachführen]
   EX --> SL
   MH --> VE
   IF --> VE[A: validate-e2e]
@@ -160,6 +160,24 @@ flowchart TB
   class PS,RA,IA,PA,RP,IP,RS,IS,BS,FP,IM,VF,DC,IF,VE,FR,MB,MT agent
 ~~~
 
-Mocks verwenden normalerweise build-system statt einzelner Feature Plans. Für andere Systeme ist build-system ein optionaler begrenzter Bauversuch auf eigenem Versuchsbranch; dessen Erkenntnisse führen zurück zur Planung. bootstrap-system ist ein Hilfsschritt bei fehlendem Fundament. slice-features und spätere Planungsänderungen bleiben im bisherigen System-Planungschat, die Umsetzung beginnt in einem neuen Chat. Die Grafik ist eine Orientierung, kein starrer Wasserfall. PRD, Design und Architektur werden bei neuen Erkenntnissen abgestimmt fortgeschrieben. Update-Skills wirken an der passenden Ebene: update-prd, update-design-brief, update-system-architecture, update-solution-architecture und update-feature-plan. define-prototype unterstützt auch Änderungen am Brief.
+Mocks verwenden normalerweise build-system. Auch Nicht-Mock-Gesamtbauten dürfen nach Prüfung bewusst übernommen werden, ohne einzelne Feature Plans nachträglich zu erzeugen. Begrenzte Versuche bleiben bis zur Übernahme auf eigenem Branch. Spätere Erweiterungen passend planen. bootstrap-system ist ein Hilfsschritt bei fehlendem Fundament. slice-features und spätere Planungsänderungen bleiben im bisherigen System-Planungschat, die Umsetzung beginnt in einem neuen Chat. Die Grafik ist eine Orientierung, kein starrer Wasserfall. PRD, Design und Architektur werden bei neuen Erkenntnissen abgestimmt fortgeschrieben. Update-Skills wirken an der passenden Ebene: update-prd, update-design-brief, update-system-architecture, update-solution-architecture und update-feature-plan. define-prototype unterstützt auch Änderungen am Brief.
 
 prime, commit und document unterstützen laufende Aufträge. reflect-rules wird nur bei konkretem Lernbedarf verwendet. Ein Skill-Aufruf allein startet keinen unabhängigen Chat. Keine Pflicht zur manuellen Eingabe jedes Skill-Namens.
+
+
+## 6. Lokale Projektbestände abschliessend bereinigen
+
+[Darstellung als SVG öffnen](diagrams/06-lokale-projektbereinigung.svg)
+
+~~~mermaid
+flowchart TB
+  A[Agents: eigene Nebenressourcen und Systemänderungen erfassen] --> R[Ein lokales Register je Projekt und Gerät]
+  R --> N[Mensch: lokale Nutzung beendet]
+  N --> C[cleanup-project: Sicherungen und konkrete Ziele prüfen]
+  C --> P[Mensch: Löschvorschau gebündelt bestätigen]
+  P --> D[Agent: bestätigte Ziele gezielt entfernen und prüfen]
+  D --> K[GitHub und benötigte interne Sicherungen bleiben]
+  D --> G[Weitere Geräte separat behandeln]
+~~~
+
+Vorlagen/Werkzeuge sind versioniert, ausgefüllte Register nicht. Geteilte Installationen und unklare Bestände bleiben erhalten. Kein automatisches Löschen nach einem Release; Details in [LOCAL-RESOURCES.md](LOCAL-RESOURCES.md).

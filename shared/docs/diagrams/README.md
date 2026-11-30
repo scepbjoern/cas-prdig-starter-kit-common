@@ -4,7 +4,7 @@ Die editierbaren Mermaid-Quellen stehen in [DIAGRAMS.md](../DIAGRAMS.md). Die An
 
 - [Ebenen und Artefakte](01-ebenen-und-artefakte.svg)
 - [Mensch und Agents im Feature-PIV](02-mensch-und-agents-im-feature-piv.svg)
-- [Schneller Bau und Mock-Gesamtbau](03-freie-visuelle-exploration.svg)
+- [Gesamtbau und bewusste Weiterverwendung](03-freie-visuelle-exploration.svg)
 - [Integration und gemeinsame Ausbaustufe](04-integration-und-gemeinsame-ausbaustufe.svg)
 - [Skills, Reihenfolge und Auslöser](05-skills-reihenfolge-und-ausloeser.svg)
 
@@ -14,6 +14,10 @@ Die folgenden SVG-Dateien enthalten bewusst grössere Schrift und weniger Detail
 
 - [Drei Ebenen: Planung und Realisierung](unterricht-01-planung-und-realisierung.svg)
 - [Mensch und Agents](unterricht-02-mensch-und-agents.svg)
-- [Schneller Bau und Mock-Gesamtbau](unterricht-03-visuelle-exploration.svg)
+- [Gesamtbau und bewusste Weiterverwendung](unterricht-03-visuelle-exploration.svg)
 
 SVG lässt sich ohne Qualitätsverlust vergrössern. Mermaid-Quellen und SVG-Zusammenfassungen bei methodischen Änderungen konsistent nachführen.
+
+- [Lokale Projektbereinigung](06-lokale-projektbereinigung.svg)
+
+Ansichten 1/3/5 und Unterrichtsansichten 1/3 am 30.11.2026 auf bewusste Gesamtbauübernahme aktualisiert; Ansicht 6 ergänzt.

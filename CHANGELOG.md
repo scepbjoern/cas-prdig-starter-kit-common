@@ -1,5 +1,13 @@
 # Änderungen
 
+## 0.1.0-preview.8 – 30.11.2026
+
+- Präzisere nächste Handlung im Planungsdialog und PRD-Reviewübergabe.
+- Sichtbare Systemgrenzen, geprüften Gesamtbau auch bei Nicht-Mocks weiterverwenden.
+- Gerätelokales Ressourcenregister, laufende Bereinigung und cleanup-project.
+- Natives Camunda-8-Run-Profil (System-Kit), aktualisierte Darstellungen/Moodle-Wege.
+
+
 ## 0.1.0-preview.7 – 30.11.2026
 
 Klare E2E-/Systemzuständigkeit auch bei automatischen Folgeangeboten; zentrale Moodle-Kapitelzuordnung und konkrete Rückwege nach Reviews. Wiederanlauf in der Benutzerumgebung und sichtbare Designprüfung für Gesamtbau und Feature-Weg; Dokumentation proportional zur Änderung. Webprofil und studentische Fachunterlagen unverändert.

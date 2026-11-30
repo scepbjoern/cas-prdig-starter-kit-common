@@ -1,3 +1,9 @@
+## Nachprüfung 0.1.0-preview.8 – 30.11.2026
+
+- 16 Werkzeugtests bestanden: Common 9, E2E 5, System 2. Sechs neue Registertests prüfen parallele Prozesse, Gerätebindung, Git-Ausschluss, Pfad-/Verknüpfungsschutz und protokollierte Einstellungsänderungen. Testfixtures nach dem Lauf entfernt; keine persönlichen Projektbestände bereinigt.
+- Common über den bestehenden Verteilweg verteilt; Manifeste, Skill-Frontmatter, SVG-XML, Moodle-Sprungziele und Git-Diffs geprüft. Gesamtbau/Weiterverwendung, Chatgrenzen, konkrete menschliche nächste Handlung und Bereinigung in den Quellen abgeglichen. Keine neuen autonomen Modell-Dialogtests; Befolgung aller Regeln bleibt praktisch nachzuprüfen.
+- Camunda-Profil aus der bereits erprobten nativen Windows-Umgebung abgeleitet: Camunda 8 Run 8.10.12 mit gebündeltem Java, H2, Start/Stopp/Wiederanlauf und fachlichem Workflow. Archivhash und lesender Topologie-/Firewallgrundcheck erneut geprüft. Neuer PowerShell-Helfer syntaktisch und auf Abbruch bei belegten Ports geprüft; kein frischer kompletter Start-/Deploy-Durchlauf mit diesem Helfer, da die Benutzerumgebung läuft. Neutrales BPMN-Beispiel XML-geprüft, noch nicht separat deployt. macOS und echter Portalverbund nicht nachgewiesen. Keine Firewall oder laufende Anwendung geändert.
+
 # Prüfstand – erste Vorschaufassung
 
 ## Nachprüfung 0.1.0-preview.7 – 30.11.2026

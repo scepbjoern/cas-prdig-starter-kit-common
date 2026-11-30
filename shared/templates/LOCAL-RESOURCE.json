@@ -1,0 +1,12 @@
+{
+  "id": "temporary-probe",
+  "kind": "directory",
+  "path": "<absoluter-Pfad>",
+  "purpose": "<Zweck>",
+  "owner": "<zuständiger-Chat-oder-Auftrag>",
+  "repository": "<zugehöriges-Repository>",
+  "origin": "created",
+  "exclusive": true,
+  "retention": "<bis-wann-benötigt-und-gegebenenfalls-Sicherungsort>",
+  "status": "active"
+}
