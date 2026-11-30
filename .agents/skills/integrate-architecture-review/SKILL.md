@@ -22,8 +22,12 @@ Sichere Änderungen und später eingehende Bestätigung jeweils gemäss commit s
 
 ## Nächster Schritt nach der Bestätigung
 
-Solution Architecture: Sobald die Architektur und Reviewbehandlung fachlich bestätigt und davon abhängige Entscheidungen geklärt sind, können die einzelnen Systeme geplant werden. Nenne tatsächlich noch fehlende Verantwortlichkeiten, System-Repositories und anschliessend create-prd. Der gemeinsame Integrationslauf folgt, sobald die Systeme zusammen startbar sind; seine aktuelle Nichtausführbarkeit blockiert die Systemplanung nicht pauschal. Architektur-Bestätigung ist keine Abnahme des fertigen Prototyps.
+Solution Architecture: Sobald die Architektur und Reviewbehandlung fachlich bestätigt und davon abhängige Entscheidungen geklärt sind, können die einzelnen Systeme geplant werden. Nenne tatsächlich noch fehlende Verantwortlichkeiten und System-Repositories. Verweise auf Moodle Kapitel 4 und 9.3 und übergib pro System an einen neuen beziehungsweise vorhandenen System-Planungschat im gemeinsamen Codex-Projekt, dort bei Bedarf System-init-project, danach create-prd. Übergabe mit System-ID, Zielrepo und gespeicherten E2E-Quellen; erstelle hier kein System-PRD und biete es auch nicht als Fortsetzung an. Der gemeinsame Integrationslauf folgt, sobald die Systeme zusammen startbar sind; seine aktuelle Nichtausführbarkeit blockiert die Systemplanung nicht pauschal. Architektur-Bestätigung ist keine Abnahme des fertigen Prototyps.
 
 System Architecture: Nach Bestätigung zu slice-features beziehungsweise zum tatsächlich noch offenen Planungsschritt führen. Bereits erarbeitete PRD-/Designgrundlagen nicht nochmals vollständig erstellen. Kritisch offene fachliche Entscheidungen mit ihrer konkreten Folge benennen.
 
 Prüfe beziehungsweise erhalte stabile IDs für Anforderungen, Szenarien, Entscheidungen und Befunde gemäss COLLABORATION.md. Prüfe den gesamten vereinbarten Umfang in der gewählten Planungstiefe, ohne nachgelagerte Detailpläne zu erzwingen. Nach der Systemplanung gilt für Mocks der Gesamtbau mit gezielten Änderungen statt einer Pflichtplanung jedes einzelnen Features; Tests und menschliche Abnahme bleiben erforderlich.
+
+## Moodle-Übergabe
+
+Nutze die Abschlussregel und die direkten Links aus der Kapitelzuordnung in docs/course/PIV-WORKFLOW.md. Erst Dokumente und Behandlungstabelle selbst lesen/fachlich bestätigen lassen. Solution: Kapitel 4/9.3 und Übergabe an Systemchats. System: Kapitel 6, slice-features im bisherigen System-Planungschat; reale Repo-/Startangaben an E2E-Koordination zurückmelden. Offene Voraussetzungen konkret benennen.

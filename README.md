@@ -16,3 +16,5 @@ Die bezeichnete Common-Version wird in die Kits kopiert. Während einer Durchfü
 Maintainer: Änderungen an gemeinsamen Inhalten ausschliesslich hier vornehmen. Danach mit tools/distribute.mjs bewusst an die beiden Kits verteilen. Das Manifest dokumentiert Dateihashes und Quellversion; lokal veränderte Kopien werden nicht überschrieben.
 
 Die bisherige Frühjahrsversion bleibt im Repository cas-prdig-starter-kit erhalten. Diese neue Fassung ist eine eigenständige Vorlage, kein automatisches Upgrade laufender Projekte.
+
+Die [Moodle-Anleitung](https://moodle.zhaw.ch/mod/page/view.php?id=2193026) führt durch die Arbeitsschritte. Lest vor dem nächsten Schritt das vom Agenten genannte Kapitel und beachtet den Zielchat. Die Kapitelzuordnung steht im [PIV-Workflow](shared/docs/PIV-WORKFLOW.md).

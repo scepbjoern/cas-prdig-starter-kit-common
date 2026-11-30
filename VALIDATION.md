@@ -1,5 +1,13 @@
 # Prüfstand – erste Vorschaufassung
 
+## Nachprüfung 0.1.0-preview.7 – 30.11.2026
+
+- Zehn bestehende Werkzeugtests bestanden: Common 3, E2E 5, System 2. Beide verteilten Common-Manifeste stimmen für je 29 Dateien; 44 Skill-Dateien mit gültigem Frontmatter geprüft.
+- Rollen- und Kapitelzuordnung gegen die Kursanleitung abgeglichen: 23 unterschiedliche Moodle-Sprungziele vorhanden. E2E → System, Review → Autor, Systemplanung → Featureaufteilung und beide Bauwege auf konsistente Anweisungen geprüft. Hilfsskills erzeugen keinen neuen Pflichtstopp.
+- Wiederanlauf und visuelle Designprüfung für Gesamtbau und Feature-Weg verankert; Umfang der Nachprüfung richtet sich nach der Änderung. Eigene Testprozesse, Benutzerlaufzeit und bestehende Daten berücksichtigt. Das Webprofil und Anwendungscode wurden nicht geändert.
+- Git-Diffs auf Formatfehler und versehentliche Übernahme privater Testfalldaten geprüft. Dies sind Werkzeugtests und eine statische Anweisungs-/Linkprüfung, kein neuer ausgeführter Modell-Dialogtest oder garantierter Befolgungsnachweis aller Modelle. Neue Praxiserprobung der Skill-Ergänzungen steht aus.
+
+
 ## Nachprüfung 0.1.0-preview.6 – 26.11.2026
 
 - Zehn bestehende Kit-Tests bestanden: Common 3, E2E 5, System 2. 44 Skill-Dateien mit Frontmatter; 19 Vorlagendateien einschliesslich Common-Kopien mit nummerierten Abschnitten; Design-Asset identisch zur Vorlage.

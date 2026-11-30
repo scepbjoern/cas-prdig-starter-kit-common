@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.1.0-preview.7 – 30.11.2026
+
+Klare E2E-/Systemzuständigkeit auch bei automatischen Folgeangeboten; zentrale Moodle-Kapitelzuordnung und konkrete Rückwege nach Reviews. Wiederanlauf in der Benutzerumgebung und sichtbare Designprüfung für Gesamtbau und Feature-Weg; Dokumentation proportional zur Änderung. Webprofil und studentische Fachunterlagen unverändert.
+
 ## 0.1.0-preview.6 – 26.11.2026
 
 Vollständige frühe Planung mit PRD-Tiefenwahl, stabile Inhalts-IDs, eindeutiger Systemchat/Init, Mock-Gesamtbau und datiertes getestetes Webprofil. Neuer System-Skill build-system für Mock-Gesamtbau und begrenzte Bauversuche; klare Chatführung und zwei Bauwege in Workflow und Darstellungen. Bestehende Fachunterlagen bleiben beim Kursupdate erhalten.

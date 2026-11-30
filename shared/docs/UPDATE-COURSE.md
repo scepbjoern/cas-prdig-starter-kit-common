@@ -1,6 +1,8 @@
 # Kursdateien bestehender Gruppen-Repositories aktualisieren
 
-**Zielversion: 0.1.0-preview.6 · 26.11.2026.**
+**Zielversion: 0.1.0-preview.7 · 30.11.2026.**
+
+preview.7 präzisiert Zuständigkeitsgrenzen, Moodle-Weiterwege sowie Wiederanlauf- und Designprüfung. Das getestete Webprofil aus preview.6 bleibt unverändert; dieses Update erfordert keine Migration der Anwendung.
 
 Neue Repositories aus **Use this template** enthalten den zu diesem Zeitpunkt aktuellen Kursstand. Bereits erstellte Gruppen-Repositories brauchen ein gezieltes Update der Kursdateien. Eure bisherigen Planungsunterlagen und eure Anwendung werden dabei erhalten.
 
@@ -12,7 +14,7 @@ Bestimmt für euer E2E-Repository und jedes bereits vorhandene System-Repository
 
 Öffnet den bisherigen Projektchat für das betreffende Repository. Falls dort mehrere Repositories bearbeitet werden, nennt zusätzlich das gewünschte Repository. Gebt folgenden Auftrag:
 
-> Aktualisiere die Kursdateien dieses bestehenden Gruppen-Repositories auf die Kursversion **0.1.0-preview.6**.
+> Aktualisiere die Kursdateien dieses bestehenden Gruppen-Repositories auf die Kursversion **0.1.0-preview.7**.
 >
 > Lies README.md und AGENTS.md. Prüfe Git-Status, vorhandene lokale Änderungen und den Stand unseres eigenen GitHub-Repositories. Erhalte auch unversionierte Dateien und bereits vorbereitete Commits; sichere das Update nachvollziehbar getrennt von unserer eigenen Arbeit.
 >

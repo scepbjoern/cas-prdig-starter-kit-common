@@ -12,3 +12,7 @@ Kein Release als fachlich abgenommen deklarieren, solange Abnahmen fehlen. Fasse
 Bereinige gezielt eigene temporäre Dateien; erhalte benötigte Quellen, Start-/Testmittel und fremde Änderungen. Keine destruktive Pauschalbereinigung.
 
 Sichere eigene Abschlussänderungen mit commit samt Push und prüfe, dass die genannten eigenen Commits auf dem vorgesehenen GitHub-Branch erreichbar sind. Bei einer Sicherung nur lokal diese Grenze ausdrücklich nennen. Eine Tag-/Release-Veröffentlichung braucht weiterhin den entsprechenden Auftrag.
+
+## Moodle-Übergabe
+
+Nutze die Abschlussregel und die direkten Links aus der Kapitelzuordnung in docs/course/PIV-WORKFLOW.md. Kapitel 8 zum tatsächlich erreichten gemeinsamen Stand und 9.5.3 zu persönlichen Nachweisen/Export nennen. Fehlende Abnahmen bleiben offen; nächste Iteration nur im vereinbarten zuständigen Planungschat, kein automatischer neuer Bauauftrag.
