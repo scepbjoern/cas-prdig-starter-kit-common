@@ -1,6 +1,6 @@
 # Kursdateien bestehender Gruppen-Repositories aktualisieren
 
-**Zielversion: 0.1.0-preview.9 · 01.12.2026.**
+**Zielversion: 0.1.0-preview.13 · 01.12.2026.**
 
 preview.7 präzisiert Zuständigkeitsgrenzen, Moodle-Weiterwege sowie Wiederanlauf- und Designprüfung. Das getestete Webprofil aus preview.6 bleibt unverändert; dieses Update erfordert keine Migration der Anwendung.
 
@@ -14,7 +14,7 @@ Bestimmt für euer E2E-Repository und jedes bereits vorhandene System-Repository
 
 Öffnet den bisherigen Projektchat für das betreffende Repository. Falls dort mehrere Repositories bearbeitet werden, nennt zusätzlich das gewünschte Repository. Gebt folgenden Auftrag:
 
-> Aktualisiere die Kursdateien dieses bestehenden Gruppen-Repositories auf die Kursversion **0.1.0-preview.9**.
+> Aktualisiere die Kursdateien dieses bestehenden Gruppen-Repositories auf die Kursversion **0.1.0-preview.13**.
 >
 > Lies README.md und AGENTS.md. Prüfe Git-Status, vorhandene lokale Änderungen und den Stand unseres eigenen GitHub-Repositories. Erhalte auch unversionierte Dateien und bereits vorbereitete Commits; sichere das Update nachvollziehbar getrennt von unserer eigenen Arbeit.
 >
@@ -51,3 +51,6 @@ preview.6 enthält ein neu geprüftes Webprofil unter profiles/web-next. Bei noc
 Bei preview.8 das neue lokale Ressourcenwerkzeug und cleanup-project sowie im System-Kit profiles/camunda-8-run gezielt mit übernehmen. Vorhandene .prdig-Register sind gerätelokale Bestandsdaten und dürfen weder ersetzt noch committet werden. Ein Kursupdate ist kein Auftrag zur Bereinigung oder Änderung bestehender Anwendungen/Laufzeiten.
 
 Bei preview.9 im E2E-Kit validate-e2e, README und MULTI-REPO.md mit aktualisieren: der Kurzaufruf umfasst die Vorbereitung des ersten Gesamtdurchstichs. Gemeinsame Rollen-/Übergaberegeln werden auch im System-Kit aktualisiert. Bestehende fachliche Unterlagen und Laufzeiten bleiben erhalten.
+
+
+Bei preview.13 die inzwischen präzisierten E2E-Fehlerübergaben, den Abschluss mit finish-release, die Starter-Zielvorgabe für Windows und macOS und die passenden Profile mit übernehmen. Camunda-Regeln gelten nur bei diesem Stack. Bestehende projektspezifische Starthelfer/Anleitungen werden nicht blind durch Profilquellen ersetzt; der zuständige Projektchat führt sie bei Bedarf gezielt nach. Kein ungefragter Datenreset, keine Firewalländerung und kein neues Bauen durch den Kursupdate-Auftrag. Bestehende Projektchats lesen nach dem Update ihre relevanten Skills neu; ein Kursupdate je Gruppen-Repository koordinieren.

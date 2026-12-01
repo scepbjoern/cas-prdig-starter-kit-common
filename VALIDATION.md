@@ -1,3 +1,10 @@
+## Nachprüfung 0.1.0-preview.13 – 01.12.2026
+
+- 17 Werkzeugtests bestanden (Common 9/E2E 5/System 3, einschliesslich elf simulierter Firewallfälle im Systemtest). Common über tools/distribute.mjs verteilt; beide Manifeste mit 34 Dateien konsistent. 47 Skill-Frontmatter und Git-Diffs geprüft. Keine Laufzeit-/Werkzeugänderung dieses Pakets.
+- Statischer Fallabgleich: Befundnummer ohne Issue, verständlicher Fehler mit Prüfnachweislink, Gesamtbau versus einzelner Feature-Chat, unbekannter Chattitel, mehrere betroffene Features, vorhandener eindeutiger versus offener Vertrag, fehlende Systemabschlussarbeit versus vollständig gesicherte Systeme. Keine neue Issue-Pflicht, keine erfundenen Titel, keine automatische Fremdchat-Abstimmung und keine Übernahme fremder Systemimplementierung.
+- Moodle-Entwurf auf aktueller Livequelle: 8.2–8.5, Camunda-Abgrenzung in 6.5 und Update-/Chat-Hinweis in 9.6 nachgeführt. 89 Links erhalten, elf geschlossene Abschnitte, 50 Unterüberschriften mit Leerabsatz und interne Ziele geprüft. Tatsächliche Speicherung/Liveprüfung ist im internen Publikationsnachweis dokumentiert.
+- Dies ist eine Anweisungs-/Werkzeugprüfung, kein neuer autonomer Modelltest und kein neuer fachlicher E2E-Lauf. Windows-/macOS- und Startergrenzen aus preview.10–12 gelten weiter; keine studentischen Projekte automatisch migriert. Technischer Praxisnachweis bleibt von menschlicher Gruppenabnahme getrennt.
+
 ## Nachprüfung 0.1.0-preview.9 – 01.12.2026
 
 - 16 bestehende Werkzeugtests bestanden (Common 9/E2E 5/System 2). Werkzeuge und Profile unverändert; gemeinsame Anweisungen über den vorhandenen Verteilweg übernommen, 34 Manifestdateien je Ziel.

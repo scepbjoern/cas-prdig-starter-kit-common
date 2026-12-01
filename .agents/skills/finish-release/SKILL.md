@@ -7,7 +7,7 @@ description: "Schliesst eine tatsächlich erreichte Ausbaustufe mit Abnahmen, Pr
 
 
 Prüfe Umfang, offene Issues, tatsächliche menschliche Abnahmen, Integrationsstand und passende Nachtests. Benenne ausgelagerte Arbeit und bekannte Grenzen. Aktualisiere Bedien-/Demohinweise proportional.
-System: sichere geprüften Commit/Tag und zugehörigen Milestone. E2E: sichere alle tatsächlich gemeinsam geprüften System-Commits, Vertragsrevision, Testdatenstand und E2E-Nachweise. Gleiche Milestone-Namen belegen keine Kompatibilität.
+System: sichere den eigenen geprüften Abschlussstand. E2E: sichere alle tatsächlich gemeinsam geprüften System-Commits, Vertragsrevision, Testdatenstand und E2E-Nachweise. Kapitel 8.5 beauftragt den E2E-Abschluss; kein zusätzlicher Pflichtaufruf in jedem bereits vollständig geprüften und gesicherten System. Fehlen dort Abnahme, Dokumentation oder gesicherte Änderungen, gezielt an den zuständigen Systemchat zurückgeben statt dessen Abschluss stellvertretend zu übernehmen. Gleiche Milestone-Namen belegen keine Kompatibilität.
 Kein Release als fachlich abgenommen deklarieren, solange Abnahmen fehlen. Fasse dann nur den technischen Zwischenstand zusammen. Tags/Veröffentlichung gemäss Auftrag; keine beweglichen main-Verweise als Reproduktionsnachweis.
 Bereinige eigene entbehrliche Testreste gemäss docs/course/LOCAL-RESOURCES.md und führe das Register nach; erhalte vorführbaren Stand und nötige Nachweise. cleanup-project erst auf gesonderten Abschlussauftrag anbieten, wenn keine Nutzung/Abgabe mehr von lokalen Beständen abhängt.
 

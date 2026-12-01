@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.1.0-preview.13 – 01.12.2026
+
+- Verständliche E2E-Befunde mit Prüfnachweislink und konkretem Gesamtbau-/Feature-Zielchat; vorhandene Verträge anwenden, offene gemeinsame Festlegungen zuerst auf E2E-Ebene klären.
+- finish-release in Kapitel 8.5 schliesst den E2E-Stand ab; keine zusätzliche Pflicht je bereits abgeschlossenem System.
+- Gemeinsame Kursregeln und Update-Anleitung angeglichen; Moodle 8.2–8.5 um Starter für Windows/macOS und klare Übergaben ergänzt.
+
 ## 0.1.0-preview.9 – 01.12.2026
 
 - E2E-Kurzaufruf führt von vorhandenen Systemständen über Vorbereitung/Start zur fachlichen Prüfung.
