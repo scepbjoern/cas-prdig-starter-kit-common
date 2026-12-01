@@ -1,3 +1,9 @@
+## Nachprüfung 0.1.0-preview.9 – 01.12.2026
+
+- 16 bestehende Werkzeugtests bestanden (Common 9/E2E 5/System 2). Werkzeuge und Profile unverändert; gemeinsame Anweisungen über den vorhandenen Verteilweg übernommen, 34 Manifestdateien je Ziel.
+- E2E-Skill und Anleitung gegen folgende Situationen gelesen: Kurzaufruf mit unvollständigem Entwurfsmanifest, erreichbare beziehungsweise fehlende Systemstände, laufende lokale Arbeit, native separat gestartete Dienste, Systemfehler mit Rückübergabe, Wiederaufnahme/Nachtest und fehlender Nachweis auf weiteren Geräten. Vorbereitung und E2E-Prüfung sind beauftragt; Systemcode und fachliche Abnahmen werden nicht übernommen. Dies ist eine statische Anweisungsprüfung, kein ausgeführter Modell-Dialogtest.
+- Skill-Frontmatter, Common-Manifeste, Git-Diffs und Moodle-Entwurf mit 8.1–8.6 geprüft. 50 Unterüberschriften, elf geschlossene Abschnitte und interne Sprungziele im Entwurf konsistent. Der echte Drei-System-Durchstich und die studentische Nutzung des Kurzaufrufs sind noch zu erproben. Kein neuer Camunda-/macOS-/Mehrgeräte-Verbundnachweis; Grenzen aus preview.8 gelten weiter.
+
 ## Nachprüfung 0.1.0-preview.8 – 30.11.2026
 
 - 16 Werkzeugtests bestanden: Common 9, E2E 5, System 2. Sechs neue Registertests prüfen parallele Prozesse, Gerätebindung, Git-Ausschluss, Pfad-/Verknüpfungsschutz und protokollierte Einstellungsänderungen. Testfixtures nach dem Lauf entfernt; keine persönlichen Projektbestände bereinigt.

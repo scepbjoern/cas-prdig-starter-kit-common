@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.1.0-preview.9 – 01.12.2026
+
+- E2E-Kurzaufruf führt von vorhandenen Systemständen über Vorbereitung/Start zur fachlichen Prüfung.
+- Native externe Dienste, klare Fehlerübergaben und Wiederholung auf Gruppencomputern erläutert.
+- Moodle-Kapitel 8 konkretisiert; gemeinsame Rollen-/Übergaberegeln verteilt.
+
 ## 0.1.0-preview.8 – 30.11.2026
 
 - Präzisere nächste Handlung im Planungsdialog und PRD-Reviewübergabe.
